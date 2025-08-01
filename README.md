@@ -93,14 +93,6 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ---
 
-## 👥 Team Chill Guys
-
-- 👨‍💻 Team Lead: Arpit Anand  
-- 👥 Members:  
-  1. Snehal Gupta  
-  2. Atharva Narkhede  
-  3. Swarup Narkhede
-
 
 ---
 
